@@ -1,0 +1,47 @@
+{
+  "name": "dsh-gh-mirror",
+  "version": "1.0.0",
+  "description": "GitHub 国内加速镜像自动测速与最快线路下载（DeepSeek Harness 插件）",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yl26114/dsh-gh-mirror.git"
+  },
+  "homepage": "https://github.com/yl26114/dsh-gh-mirror#readme",
+  "bugs": {
+    "url": "https://github.com/yl26114/dsh-gh-mirror/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "mirror",
+    "download",
+    "加速"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "bin",
+    "test",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

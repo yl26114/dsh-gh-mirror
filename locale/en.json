@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub fast mirror",
+    "description": "Benchmarks domestic GitHub mirror proxies and the direct route on this machine, then downloads over the fastest line with automatic fallback."
+  }
+}

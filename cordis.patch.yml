@@ -1,0 +1,32 @@
+# dsh-gh-mirror 的插件注册与默认配置。
+# 发布版包名 dsh-gh-mirror；用户可在 profile patch 里覆盖同名 config 调整镜像池。
+- insert:
+    - id: gh-mirror
+      name: dsh-gh-mirror
+      config:
+        connections: 4
+        sampleBytes: 196608
+        timeoutMs: 7000
+        # 五轮平均吞吐筛选后的默认池（2026-12 于开发机）。
+        # 运行环境不同会重新实测，这里只是候选顺序；谁快用谁。
+        mirrors:
+          - https://gh.chjina.com
+          - https://ghp.keleyaa.com
+          - https://gh.catmak.name
+          - https://ghfile.geekertao.top
+          - https://github.boki.moe
+          - https://gh-proxy.org
+          - https://ghproxy.imciel.com
+          - https://gh.ddlc.top
+          - https://edgeone.gh-proxy.org
+          - https://githubproxy.cc
+          - https://gh.monlor.com
+          - https://cdn.crashmc.com
+          - https://github.ednovas.xyz
+          - https://gitproxy.mrhjx.cn
+        rawMirrors:
+          - https://githubraw.com
+        jsdelivr:
+          - https://fastly.jsdelivr.net
+          - https://testingcf.jsdelivr.net
+          - https://gcore.jsdelivr.net
