@@ -49,7 +49,6 @@ GitHub 来源首次安装若停在 `ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED`，按 
 | `ghfile.geekertao.top` | 146 KB/s | 会 302 到 `gh.dpik.top`，仍返回文件 |
 | `github.boki.moe` | 145 KB/s | |
 | `gh-proxy.org` | 143 KB/s | |
-| `ghproxy.imciel.com` | 142 KB/s | |
 | `gh.ddlc.top` | 141 KB/s | |
 | `edgeone.gh-proxy.org` | 138 KB/s | 波动极大（38~326 KB/s） |
 | `githubproxy.cc` | 136 KB/s | |
@@ -60,7 +59,7 @@ GitHub 来源首次安装若停在 `ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED`，按 
 
 > **这些数字只是开发机的实测值，不代表你的环境。** 插件每次运行都会在你的机器上重新实测全部候选 + 直连，谁快用谁。公益镜像寿命很短，失效的会自动跳过；写死单个镜像的方案经常踩到挂掉的站点。
 
-已剔除（平均最慢或失效）：`gh-proxy.com`、`ghproxy.net`、`gh-proxy.cc`、`gh.nxnow.top`、`cdn.gh-proxy.org`，以及一批返回广告页/域名失效的地址（见 `EXCLUDED`）。
+已剔除（平均最慢或失效）：`gh-proxy.com`、`ghproxy.net`、`gh-proxy.cc`、`gh.nxnow.top`、`cdn.gh-proxy.org`，以及一批返回广告页/域名失效的地址（见 `EXCLUDED`）。`ghproxy.imciel.com` 由维护者主动请求移除（CF Workers 免费额度日限 10 万，已多次触顶并配严格限流）。
 
 ## 独立 CLI
 
