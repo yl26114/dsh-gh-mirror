@@ -1,6 +1,6 @@
 {
   "name": "dsh-gh-mirror",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "GitHub 国内加速镜像自动测速与最快线路下载（DeepSeek Harness 插件）",
   "type": "module",
   "license": "MIT",
@@ -37,6 +37,7 @@
     "locale/*.json",
     "icon.svg",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "dsh": {
